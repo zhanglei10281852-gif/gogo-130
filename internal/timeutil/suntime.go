@@ -60,7 +60,7 @@ func Compute(date time.Time, loc Location) SunEvent {
 	epsilon := epsilon0 + 0.00256*math.Cos(toRad(125.04-1934.136*t))
 	declination := toDeg(math.Asin(math.Sin(toRad(epsilon)) * math.Sin(toRad(appLong))))
 
-	y := math.Pow(math.Tan(toRad(epsilon)), 2)
+	y := math.Pow(math.Tan(toRad(epsilon/2)), 2)
 	eoT := 4 * toDeg(
 		y*math.Sin(2*toRad(l0))-
 			2*e*math.Sin(toRad(m))+
