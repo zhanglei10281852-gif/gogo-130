@@ -1,0 +1,10 @@
+{
+  "station_id": "ST-001",
+  "station_name": "青松护林站",
+  "latitude": 27.85,
+  "longitude": 113.15,
+  "timezone_offset_hours": 8,
+  "listen_addr": ":52640",
+  "recovery_interval_seconds": 30,
+  "upload_backoff_ms": 500
+}
